@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#07090D</color>
+    <color name="bg_midnight_top">#0D1320</color>
+    <color name="bg_slate_top">#121821</color>
+    <color name="overlay_scrim">#4804070D</color>
+
+    <color name="glass_surface">#990F1522</color>
+    <color name="glass_card">#73121926</color>
+    <color name="glass_card_focused">#BA243149</color>
+    <color name="glass_pill">#70151E2E</color>
+    <color name="glass_pill_focused">#B8273650</color>
+
+    <color name="stroke_subtle">#3DFFFFFF</color>
+    <color name="stroke_focused">#F0F6FAFF</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#8A97AA</color>
+
+    <color name="accent_active">#6EE7B7</color>
+    <color name="accent_cool">#7DD3FC</color>
+    <color name="accent_warn">#FBBF24</color>
+</resources>

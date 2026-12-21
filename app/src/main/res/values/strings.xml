@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aether TV</string>
+    <string name="a11y_service_label">Aether TV Remote Shortcuts</string>
+    <string name="a11y_service_description">Optional remote button shortcuts (YouTube, Settings, Inputs) with automatic volume-repeat preservation.</string>
+</resources>

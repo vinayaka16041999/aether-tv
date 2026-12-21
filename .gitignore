@@ -1,0 +1,91 @@
+
+
+# --- Safe publication defaults ---
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+credentials.json
+auth.json
+token.json
+cookies*
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+
+# Runtime state, logs, locks, and databases
+data/
+run/
+logs/
+state/
+sessions/
+*.log
+*.out
+*.pid
+*.lock
+!Cargo.lock
+!uv.lock
+!flake.lock
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Agent/session-local material
+.claude/
+.pi-agent/
+.aib-profile/
+.onboard*/
+*.output.jsonl
+*.prompt.txt
+
+# Dependencies, virtual environments, and build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.hypothesis/
+.gradle/
+build/
+dist/
+target/
+target-*/
+.next/
+.turbo/
+.cache/
+.type-coverage/
+.wrangler/
+*.tsbuildinfo
+*.egg-info/
+
+# Local worker state and backups
+.workers/
+wakes/
+_deleted_*/
+*.bak-*
+*.swp
+*~
+.DS_Store
+
+# Binaries and media captures
+*.apk
+*.aab
+*.mkv
+*.mp4
+*.webm
+*.torrent
+local.properties
+
+# Project-local reference/QA material
+screenshots/

@@ -1,0 +1,2 @@
+-keep class com.aethertv.core.remote.RemoteKeyAccessibilityService { *; }
+-dontwarn java.lang.invoke.*
